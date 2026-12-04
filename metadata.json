@@ -1,0 +1,6 @@
+{
+  "name": "PocketMate",
+  "description": "Smart student pocket money and daily expense tracker in INR",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

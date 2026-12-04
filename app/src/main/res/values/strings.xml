@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PocketMate</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_splits">Splits</string>
+    <string name="nav_savings">Savings</string>
+    <string name="nav_archive">Archive</string>
+    <string name="cd_refresh_dashboard">Refresh dashboard</string>
+    <string name="cd_new_month">Start new month</string>
+    <string name="cd_backup_restore">Backup, restore, and CSV export</string>
+    <string name="cd_budget_setup">Budget and extra income setup</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_add_expense">Add expense</string>
+    <string name="cd_edit_expense">Edit expense</string>
+    <string name="cd_delete_expense">Delete expense</string>
+    <string name="cd_delete_goal">Delete savings goal</string>
+    <string name="cd_delete_split">Delete friend split</string>
+    <string name="cd_delete_archive">Delete archived month</string>
+    <string name="cd_delete_income">Delete extra income</string>
+</resources>
